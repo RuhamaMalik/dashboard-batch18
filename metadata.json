@@ -1,0 +1,6 @@
+{
+  "name": "Finebank - Financial Management Dashboard",
+  "description": "Responsive financial management dashboard for tracking balances, savings goals, upcoming bills, expenses, and transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
